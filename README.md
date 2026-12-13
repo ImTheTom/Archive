@@ -6,10 +6,10 @@ A consolidated collection of older side projects, university coursework, coding 
 
 | Directory | Description | Primary Stack |
 | :--- | :--- | :--- |
-| [`uni-work/`](./uni-work) | University coursework and assessments (e.g. `CAB230`), saved from past semesters. | PHP, MATLAB, Web |
-| [`pre-2020/`](./pre-2020) | Early side projects and experiments written before 2020 (formerly `OldSideProjectsCode`). | Various |
-| [`code-questions/`](./code-questions) | Solutions for coding challenge sites and miscellaneous learning snippets. | Python, JS, etc. |
-| [`other-projects/`](./other-projects) | A mix of smaller standalone projects and experiments, including a Discord bot. | Go, TypeScript, Shell |
+| [`uni-work/`](./uni-work) | University coursework and assessments (e.g. `CAB230`, `CAB420`, `EGB242`), saved from past semesters. | MATLAB, Python, PHP, Java, C, JS |
+| [`pre-2020/`](./pre-2020) | Early side projects and experiments written before 2020 (formerly `OldSideProjectsCode`). | Python, C#, C++, Go, JS, PHP |
+| [`code-questions/`](./code-questions) | Solutions for Advent of Code, LeetCode, and miscellaneous Go/TypeScript learning snippets. | Go, TypeScript, SQL |
+| [`other-projects/`](./other-projects) | Smaller standalone projects and experiments, including a Discord bot, web apps, and a mobile app. | Go, TypeScript, React |
 | [`labyrinth-searcher/`](./labyrinth-searcher) | Archived copy of my fork of a maze/labyrinth search project (`labyrinth-Searcher`). | Python |
 
 ## Notes

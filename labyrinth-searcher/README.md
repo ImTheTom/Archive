@@ -1,6 +1,6 @@
 ## Labyrinth Searcher
 
-A Maze Generator was forked form https://github.com/ryukinix
+A Maze Generator was forked from https://github.com/ryukinix
 
 Upon that I built search algorithms to find the solution. 
 

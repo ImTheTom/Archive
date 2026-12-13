@@ -15,7 +15,6 @@ setup(
     name='coinget',
     version='1.1',
     author='Tom Bowyer',
-    author_email='tom.bowyer4310@gmail.com',
     url = 'https://github.com/ImTheTom/CoinGet',
     license='BSD',
     description = 'Get cryptocurrency data from command line',
