@@ -1,0 +1,10 @@
+config/config.json
+config/config-dev.json
+
+/bot
+
+assets/images/
+
+tmp.txt
+
+/gen-help
