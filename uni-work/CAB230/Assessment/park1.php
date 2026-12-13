@@ -78,7 +78,7 @@ $_SESSION['parkID']=$parkcode;
         }
       </script>
       <script async defer
-      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCbtgYa4TpH6fVWRx_o2GN9PZgRDakerqg&callback=initMap">
+      src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap">
       </script>
     </div>
     <form id="secondForm" action = "PHP/submitReview.php">
