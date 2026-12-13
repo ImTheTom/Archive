@@ -84,7 +84,7 @@ if (empty($name) && empty($suburb) && empty($rating)&& empty($latitude)&& empty(
       }
       </script>
       <script async defer
-      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCbtgYa4TpH6fVWRx_o2GN9PZgRDakerqg&callback=initMap">
+      src="https://maps.googleapis.com/maps/api/js?key=YOU_GOOGLE_API_KEY&callback=initMap">
       </script>
     </div>
     <table bgcolor="#FFF";> <!--Table which contains the parks that were found from the search contains links to the park itself-->
